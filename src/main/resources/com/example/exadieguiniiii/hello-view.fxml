@@ -78,7 +78,10 @@
                   </stops>
                </RadialGradient>
             </fill></Rectangle>
-         <Button layoutX="78.0" layoutY="18.0" mnemonicParsing="false" text="Calcu" />
+         <Button layoutX="78.0" layoutY="18.0" mnemonicParsing="false" text="Calcular Área del circulini" />
+         <Button layoutX="100.0" layoutY="268.0" mnemonicParsing="false" onAction="#onMoCirculo" text="Mostrar Circulini" />
+         <Button layoutX="368.0" layoutY="268.0" mnemonicParsing="false" text="Mostrar Cuadradini" />
+         <Button layoutX="633.0" layoutY="268.0" mnemonicParsing="false" text="Mostrar Rectangulini" />
       </children>
    </Pane>
 
