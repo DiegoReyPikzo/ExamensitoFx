@@ -10,9 +10,9 @@
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
-   <Pane prefHeight="355.0" prefWidth="476.0">
+   <Pane prefHeight="595.0" prefWidth="1069.0">
       <children>
-         <Circle layoutX="100.0" layoutY="130.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" visible="false">
+         <Circle fx:id="circulin" layoutX="704.0" layoutY="130.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" visible="false">
             <fill>
                <LinearGradient endX="1.0" endY="1.0">
                   <stops>
@@ -34,7 +34,7 @@
                   </stops>
                </LinearGradient>
             </fill></Circle>
-         <Rectangle arcHeight="5.0" arcWidth="5.0" height="200.0" layoutX="231.0" layoutY="30.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="200.0">
+         <Rectangle fx:id="cuadradin" arcHeight="5.0" arcWidth="5.0" height="200.0" layoutX="611.0" layoutY="30.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="200.0">
             <fill>
                <LinearGradient endX="1.0" endY="1.0">
                   <stops>
@@ -51,7 +51,7 @@
                   </stops>
                </LinearGradient>
             </fill></Rectangle>
-         <Rectangle arcHeight="5.0" arcWidth="5.0" height="200.0" layoutX="461.0" layoutY="30.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="367.0">
+         <Rectangle fx:id="rectangulin" arcHeight="5.0" arcWidth="5.0" disable="true" height="200.0" layoutX="528.0" layoutY="31.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="367.0">
             <fill>
                <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
                   <stops>
@@ -78,12 +78,17 @@
                   </stops>
                </RadialGradient>
             </fill></Rectangle>
-         <Button layoutX="78.0" layoutY="18.0" mnemonicParsing="false" text="Calcular Área del circulini" />
+         <Button layoutX="54.0" layoutY="83.0" mnemonicParsing="false" onAction="#onCalareaCirc" text="Calcular Área del circulini" />
          <Button layoutX="100.0" layoutY="268.0" mnemonicParsing="false" onAction="#onMoCirculo" text="Mostrar Circulini" />
-         <Button layoutX="368.0" layoutY="268.0" mnemonicParsing="false" text="Mostrar Cuadradini" />
-         <Button layoutX="633.0" layoutY="268.0" mnemonicParsing="false" text="Mostrar Rectangulini" />
+         <Button layoutX="368.0" layoutY="268.0" mnemonicParsing="false" onAction="#onMoCuadrado" text="Mostrar Cuadradini" />
+         <Button layoutX="633.0" layoutY="268.0" mnemonicParsing="false" onAction="#onMoRectangulo" text="Mostrar Rectangulini" />
+         <Label fx:id="resultadoCua" layoutX="354.0" layoutY="214.0" />
+         <TextField fx:id="huec1" layoutX="312.0" layoutY="95.0" />
+         <TextField fx:id="huec2" layoutX="312.0" layoutY="153.0" />
+         <Button layoutX="47.0" layoutY="131.0" mnemonicParsing="false" onAction="#onCalareaCua" text="Calcular Área del cuadradini" />
+         <Button layoutX="43.0" layoutY="178.0" mnemonicParsing="false" onAction="#onCalAreaRec" text="Calcular Área del rectangulini" />
+         <Label fx:id="resultadoCir" layoutX="386.0" layoutY="214.0" />
+         <Label fx:id="resultadoRec" layoutX="372.0" layoutY="222.0" />
       </children>
    </Pane>
-
-    <Label fx:id="welcomeText" />
 </VBox>
