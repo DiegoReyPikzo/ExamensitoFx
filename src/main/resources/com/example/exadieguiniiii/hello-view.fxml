@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.shape.*?>
+
+<VBox alignment="CENTER" prefHeight="454.0" prefWidth="961.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.exadieguiniiii.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Pane prefHeight="355.0" prefWidth="476.0">
+      <children>
+         <Circle layoutX="100.0" layoutY="130.0" radius="100.0" stroke="BLACK" strokeType="INSIDE" visible="false">
+            <fill>
+               <LinearGradient endX="1.0" endY="1.0">
+                  <stops>
+                     <Stop>
+                        <color>
+                           <Color red="0.11019736528396606" green="0.8815789222717285" blue="0.22590459883213043" />
+                        </color>
+                     </Stop>
+                     <Stop offset="0.9961685823754789">
+                        <color>
+                           <Color red="0.9736841917037964" green="0.03606237843632698" blue="0.03606237843632698" />
+                        </color>
+                     </Stop>
+                     <Stop offset="1.0">
+                        <color>
+                           <Color red="0.9736841917037964" green="0.03606237843632698" blue="0.03606237843632698" />
+                        </color>
+                     </Stop>
+                  </stops>
+               </LinearGradient>
+            </fill></Circle>
+         <Rectangle arcHeight="5.0" arcWidth="5.0" height="200.0" layoutX="231.0" layoutY="30.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="200.0">
+            <fill>
+               <LinearGradient endX="1.0" endY="1.0">
+                  <stops>
+                     <Stop>
+                        <color>
+                           <Color red="0.16200000047683716" green="0.7820287942886353" blue="0.8100000023841858" />
+                        </color>
+                     </Stop>
+                     <Stop offset="1.0">
+                        <color>
+                           <Color red="1.0" green="1.0" blue="1.0" />
+                        </color>
+                     </Stop>
+                  </stops>
+               </LinearGradient>
+            </fill></Rectangle>
+         <Rectangle arcHeight="5.0" arcWidth="5.0" height="200.0" layoutX="461.0" layoutY="30.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="367.0">
+            <fill>
+               <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                  <stops>
+                     <Stop>
+                        <color>
+                           <Color red="0.44287630915641785" green="0.02759999968111515" blue="0.9200000166893005" />
+                        </color>
+                     </Stop>
+                     <Stop offset="0.6323024054982818">
+                        <color>
+                           <Color red="0.25920000672340393" green="0.7200000286102295" blue="0.7200000286102295" />
+                        </color>
+                     </Stop>
+                     <Stop offset="0.865979381443299">
+                        <color>
+                           <Color red="0.42917999625205994" green="0.02759999968111515" blue="0.9200000166893005" />
+                        </color>
+                     </Stop>
+                     <Stop offset="1.0">
+                        <color>
+                           <Color red="0.25798001885414124" green="0.7236841917037964" blue="0.7236841917037964" />
+                        </color>
+                     </Stop>
+                  </stops>
+               </RadialGradient>
+            </fill></Rectangle>
+         <Button layoutX="78.0" layoutY="18.0" mnemonicParsing="false" text="Calcu" />
+      </children>
+   </Pane>
+
+    <Label fx:id="welcomeText" />
+</VBox>
